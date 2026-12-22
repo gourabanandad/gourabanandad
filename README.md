@@ -49,7 +49,7 @@
         <h4>⚡ Technical Edge & Interests</h4>
         <ul>
           <li>🔐 <b>Cryptographic Systems:</b> Implementing <a href="https://github.com/gourabanandad/verkle-tree"><b>Verkle Trees with KZG polynomial commitments</b></a> in Rust for stateless blockchain verification.</li>
-          <li>⚡ <b>Native Extensions:</b> Writing high-speed C modules exposed to Python (<a href="https://github.com/gourabanandad/pyfastmath"><b>pyfastmath</b></a>) to maximize computational throughput.</li>
+          <li>🧹 <b>Systems CLI Tooling:</b> Building <a href="https://github.com/gourabanandad/bloatctl"><b>bloatctl</b></a> in Go to reclaim stale developer disk space and prevent high-RAM Linux desktop freezes.</li>
           <li>💬 <b>Get in Touch:</b> Open to discussions on systems architecture, ML research, open-source initiatives, and engineering roles!</li>
         </ul>
       </td>
@@ -97,7 +97,7 @@
 | 🛠️ [**Error Translator CLI v2**](https://github.com/gourabanandad/error-translator-cli-v2) | Converts Python tracebacks into actionable, plain-English explanations using an offline rule engine. Includes CLI, auto-hook, and API support. | `Python` `AST` `CLI` `Rule Engine` | [Repository ↗](https://github.com/gourabanandad/error-translator-cli-v2) |
 | 👁️ [**Face-Sort-AI**](https://github.com/gourabanandad/Face-Sort-AI) | Intelligent face clustering system leveraging pretrained deep learning models for face detection, embeddings, and unsupervised clustering across photo collections. | `Python` `PyTorch` `Deep Learning` `OpenCV` | [Repository ↗](https://github.com/gourabanandad/Face-Sort-AI) |
 | 🔐 [**Verkle Tree**](https://github.com/gourabanandad/verkle-tree) | Implementation of Verkle trees with KZG polynomial commitments in Rust for efficient stateless blockchain verification. | `Rust` `KZG Commitments` `Ethereum Cryptography` | [Repository ↗](https://github.com/gourabanandad/verkle-tree) |
-| ⚡ [**pyfastmath**](https://github.com/gourabanandad/pyfastmath) | High-performance mathematical library written in C and exposed to Python via CPython native extensions. | `C` `CPython Extensions` `Python` | [Repository ↗](https://github.com/gourabanandad/pyfastmath) |
+| 🧹 [**bloatctl**](https://github.com/gourabanandad/bloatctl) | Go CLI/TUI for reclaiming stale developer disk space safely (`scan`, `clean` to XDG Trash) and preventing high-RAM Linux desktop freezes (`guard`). | `Go` `Bubble Tea` `Cobra` `Linux` | [Repository ↗](https://github.com/gourabanandad/bloatctl) |
 | 🤖 [**BERT Intent Classifier**](https://github.com/gourabanandad/intent_classification) | Fine-tuned transformer model on BERT architecture to classify user intent for conversational AI and dialog systems. | `PyTorch` `Transformers` `BERT` `NLP` | [Repository ↗](https://github.com/gourabanandad/intent_classification) |
 | 📄 [**OCR & Table Extraction**](https://github.com/gourabanandad/OCR-updated) | Document AI system using `pix2table` and OpenCV for high-precision text and tabular layout extraction from documents. | `Python` `OpenCV` `Deep Learning` `OCR` | [Repository ↗](https://github.com/gourabanandad/OCR-updated) |
 | 💳 [**Loan Default Classifier**](https://github.com/gourabanandad/Predicting-Loan-Default-Classification) | Machine learning pipeline engineered to predict borrower loan defaults based on financial credit risk data. | `Scikit-Learn` `Pandas` `EDA` `Classification` | [Repository ↗](https://github.com/gourabanandad/Predicting-Loan-Default-Classification) |
@@ -207,17 +207,17 @@
       </a>
     </td>
     <td align="center" width="50%" valign="top">
-      <h4>⚡ pyfastmath (PyPI)</h4>
+      <h4>🧹 bloatctl (Go CLI / Releases)</h4>
       <p>
-        <a href="https://pypi.org/project/pyfastmath/" target="_blank">
-          <img src="https://img.shields.io/pypi/v/pyfastmath?style=for-the-badge&color=0E75B6&logo=pypi&logoColor=white" alt="PyPI Version" />
+        <a href="https://github.com/gourabanandad/bloatctl/releases" target="_blank">
+          <img src="https://img.shields.io/github/v/release/gourabanandad/bloatctl?style=for-the-badge&color=0E75B6&logo=github&logoColor=white" alt="Latest Release" />
         </a>
-        <a href="https://pypi.org/project/pyfastmath/" target="_blank">
-          <img src="https://img.shields.io/pypi/dm/pyfastmath?style=for-the-badge&color=0E75B6&logo=pypi&logoColor=white" alt="Monthly Downloads" />
+        <a href="https://github.com/gourabanandad/bloatctl/releases" target="_blank">
+          <img src="https://img.shields.io/github/downloads/gourabanandad/bloatctl/total?style=for-the-badge&color=0E75B6&logo=github&logoColor=white" alt="Total Downloads" />
         </a>
       </p>
-      <a href="https://pepy.tech/project/pyfastmath" target="_blank">
-        <img src="https://static.pepy.tech/badge/pyfastmath" alt="Total Downloads" />
+      <a href="https://github.com/gourabanandad/bloatctl" target="_blank">
+        <img src="https://img.shields.io/badge/Go-1.22+-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go 1.22+" />
       </a>
     </td>
   </tr>
